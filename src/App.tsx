@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Menu, X, Mail, Phone, MapPin, Github, Linkedin, ExternalLink, Code2, Briefcase, GraduationCap, Award, Target } from 'lucide-react';
+import { Menu, X, Mail, MapPin, Github, Linkedin, ExternalLink, Code2, Briefcase, GraduationCap, Award, Target } from 'lucide-react';
 
 function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -89,7 +89,7 @@ function App() {
                   href="https://linkedin.com/in/harini-c-31b9b7256/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center space-x-2 px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-800 transition-colors"
+                  className="flex items-center space-x-2 px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-00 transition-colors"
                 >
                   <Linkedin className="w-5 h-5" />
                   <span>View Here</span>
